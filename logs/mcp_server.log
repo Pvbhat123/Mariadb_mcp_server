@@ -1,0 +1,415 @@
+2025-09-09 16:45:48,895 - config - INFO - Selected Embedding Provider: None
+2025-09-09 16:45:48,896 - config - INFO - No EMBEDDING_PROVIDER selected or it is set to None. Disabling embedding features.
+2025-09-09 16:45:48,896 - config - INFO - Read-only mode: False
+2025-09-09 16:45:48,897 - config - INFO - Logging to console and to file: logs/mcp_server.log (Level: INFO, MaxSize: 10485760B, Backups: 5)
+2025-09-09 16:46:07,542 - config - INFO - Successfully imported google.genai
+2025-09-09 16:46:07,598 - config - INFO - Initializing MariaDB_Server...
+2025-09-09 16:46:07,668 - config - INFO - Creating connection pool for root@localhost:3307/_1bd3e0294da19198 (max size: 10)
+2025-09-09 16:46:07,719 - config - ERROR - Failed to initialize database connection pool: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:07,722 - config - CRITICAL - Server setup failed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:07,726 - config - CRITICAL - Server failed to start or crashed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 837, in <module>
+    anyio.run(
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_core\_eventloop.py", line 74, in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2316, in run
+    return runner.run(wrapper())
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2304, in wrapper
+    return await func(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:07,733 - config - INFO - Server exiting with code 1.
+2025-09-09 16:46:36,283 - config - INFO - Selected Embedding Provider: None
+2025-09-09 16:46:36,284 - config - INFO - No EMBEDDING_PROVIDER selected or it is set to None. Disabling embedding features.
+2025-09-09 16:46:36,284 - config - INFO - Read-only mode: False
+2025-09-09 16:46:36,285 - config - INFO - Logging to console and to file: logs/mcp_server.log (Level: INFO, MaxSize: 10485760B, Backups: 5)
+2025-09-09 16:46:38,570 - config - INFO - Successfully imported google.genai
+2025-09-09 16:46:38,581 - config - INFO - Initializing MariaDB_Server...
+2025-09-09 16:46:38,590 - config - INFO - Creating connection pool for root@localhost:3307/_1bd3e0294da19198 (max size: 10)
+2025-09-09 16:46:38,604 - config - ERROR - Failed to initialize database connection pool: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:38,606 - config - CRITICAL - Server setup failed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:38,610 - config - CRITICAL - Server failed to start or crashed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 837, in <module>
+    anyio.run(
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_core\_eventloop.py", line 74, in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2316, in run
+    return runner.run(wrapper())
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2304, in wrapper
+    return await func(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:46:38,615 - config - INFO - Server exiting with code 1.
+2025-09-09 16:52:34,848 - config - INFO - Selected Embedding Provider: None
+2025-09-09 16:52:34,849 - config - INFO - No EMBEDDING_PROVIDER selected or it is set to None. Disabling embedding features.
+2025-09-09 16:52:34,850 - config - INFO - Read-only mode: False
+2025-09-09 16:52:34,850 - config - INFO - Logging to console and to file: logs/mcp_server.log (Level: INFO, MaxSize: 10485760B, Backups: 5)
+2025-09-09 16:52:37,135 - config - INFO - Successfully imported google.genai
+2025-09-09 16:52:37,146 - config - INFO - Initializing MariaDB_Server...
+2025-09-09 16:52:37,155 - config - INFO - Creating connection pool for root@localhost:3307/_1bd3e0294da19198 (max size: 10)
+2025-09-09 16:52:37,170 - config - ERROR - Failed to initialize database connection pool: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:52:37,172 - config - CRITICAL - Server setup failed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:52:37,175 - config - CRITICAL - Server failed to start or crashed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 837, in <module>
+    anyio.run(
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_core\_eventloop.py", line 74, in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2316, in run
+    return runner.run(wrapper())
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2304, in wrapper
+    return await func(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:52:37,180 - config - INFO - Server exiting with code 1.
+2025-09-09 16:53:50,908 - config - INFO - Selected Embedding Provider: None
+2025-09-09 16:53:50,909 - config - INFO - No EMBEDDING_PROVIDER selected or it is set to None. Disabling embedding features.
+2025-09-09 16:53:50,910 - config - INFO - Read-only mode: False
+2025-09-09 16:53:50,910 - config - INFO - Logging to console and to file: logs/mcp_server.log (Level: INFO, MaxSize: 10485760B, Backups: 5)
+2025-09-09 16:53:52,883 - config - INFO - Successfully imported google.genai
+2025-09-09 16:53:52,894 - config - INFO - Initializing MariaDB_Server...
+2025-09-09 16:53:52,903 - config - INFO - Creating connection pool for root@localhost:3307/_1bd3e0294da19198 (max size: 10)
+2025-09-09 16:53:52,935 - config - ERROR - Failed to initialize database connection pool: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:53:52,937 - config - CRITICAL - Server setup failed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:53:52,941 - config - CRITICAL - Server failed to start or crashed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 837, in <module>
+    anyio.run(
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_core\_eventloop.py", line 74, in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2316, in run
+    return runner.run(wrapper())
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2304, in wrapper
+    return await func(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:53:52,945 - config - INFO - Server exiting with code 1.
+2025-09-09 16:54:50,037 - config - INFO - Selected Embedding Provider: None
+2025-09-09 16:54:50,037 - config - INFO - No EMBEDDING_PROVIDER selected or it is set to None. Disabling embedding features.
+2025-09-09 16:54:50,037 - config - INFO - Read-only mode: False
+2025-09-09 16:54:50,038 - config - INFO - Logging to console and to file: logs/mcp_server.log (Level: INFO, MaxSize: 10485760B, Backups: 5)
+2025-09-09 16:54:52,652 - config - INFO - Successfully imported google.genai
+2025-09-09 16:54:52,663 - config - INFO - Initializing MariaDB_Server...
+2025-09-09 16:54:52,673 - config - INFO - Creating connection pool for root@localhost:3307/_1bd3e0294da19198 (max size: 10)
+2025-09-09 16:54:52,688 - config - ERROR - Failed to initialize database connection pool: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:54:52,692 - config - CRITICAL - Server setup failed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:54:52,697 - config - CRITICAL - Server failed to start or crashed: (1049, "Unknown database '_1bd3e0294da19198'")
+Traceback (most recent call last):
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 837, in <module>
+    anyio.run(
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_core\_eventloop.py", line 74, in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2316, in run
+    return runner.run(wrapper())
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pvbha\AppData\Roaming\uv\python\cpython-3.11.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2304, in wrapper
+    return await func(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 791, in run_async_server
+    await self.initialize_pool()
+  File "D:\erp\mariadb_mcp_server\mcp\src\server.py", line 75, in initialize_pool
+    self.pool = await asyncmy.create_pool(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy\\pool.pyx", line 216, in _create_pool
+  File "asyncmy\\pool.pyx", line 217, in asyncmy.pool._create_pool
+  File "asyncmy\\pool.pyx", line 145, in fill_free_pool
+  File "asyncmy\\connection.pyx", line 1345, in _connect
+  File "asyncmy\\connection.pyx", line 596, in connect
+  File "asyncmy\\connection.pyx", line 574, in asyncmy.connection.Connection.connect
+  File "asyncmy\\connection.pyx", line 833, in _request_authentication
+  File "asyncmy\\connection.pyx", line 646, in read_packet
+  File "asyncmy\\protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy\\errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy\\errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+asyncmy.errors.OperationalError: (1049, "Unknown database '_1bd3e0294da19198'")
+2025-09-09 16:54:52,702 - config - INFO - Server exiting with code 1.
